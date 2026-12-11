@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Academy.TextTools/Academy.TextTools.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Academy.TextTools.Tests/Academy.TextTools.Tests.csproj" />
+  </Folder>
+</Solution>
